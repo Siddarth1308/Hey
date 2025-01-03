@@ -69,7 +69,7 @@ Click on these badges to see how you might be able to help:
 
 ## Resources
 
-This project lists books and other resources grouped by genres:
+This project provides you with the list of books and other resources grouped by genres:
 
 ### Books
 
